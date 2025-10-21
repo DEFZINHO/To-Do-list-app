@@ -1,0 +1,39 @@
+ #Navbar-Header{
+  color: aqua;
+  font-size: 50px;
+  font-weight: bold;
+ }
+  #Navbar-Para{
+      color: white;
+      font-size: 30px;
+      font-weight: bold;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+  .navbar{
+    padding: 10px 20px;
+    background-color: black;
+  }
+#input{
+  text-align: center;
+  width: 400px;
+  height: 40px;
+  border-radius: 5px;
+  border: 2px solid black;
+  margin-right: 10px;;
+}
+#btn{
+  text-align: center;
+  width: 100px;
+  height: 36px;
+  border-radius: 5px;
+  border: 2px solid black;
+  background-color: lightblue;
+  font-weight: bold;
+    cursor: pointer;}
+    .input-container{
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    
